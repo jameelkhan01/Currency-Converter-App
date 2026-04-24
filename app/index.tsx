@@ -13,7 +13,7 @@ import {
 import { Dropdown } from 'react-native-element-dropdown';
 import { heightPercentageToDP as hp, widthPercentageToDP as wp } from 'react-native-responsive-screen';
 
-const API_KEY = '550076ec03bf0fcd6cc81fe3'; 
+const API_KEY = 'Your API-Key'; 
 
 const currencies = [
   { label: 'United States Dollar', value: 'USD', flag: '🇺🇸' },
